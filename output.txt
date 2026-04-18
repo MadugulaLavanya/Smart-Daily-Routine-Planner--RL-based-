@@ -1,0 +1,15 @@
+﻿Training agent for 5000 episodes...
+Training complete!
+
+--- Optimized Daily Routine ---
+Morning    -> Study
+Afternoon  -> Exercise
+Evening    -> Rest
+
+Final Reward Score: 15
+------------------------------
+
+Learned Policy (Action with max Q-value per slot):
+Morning   : (Optimized via RL)
+Afternoon : (Optimized via RL)
+Evening   : (Optimized via RL)
